@@ -1,0 +1,74 @@
+/* ===specimen Outfit google font link === */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+/* === global reset === */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* === color variables === */
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Slate-300: hsl(212, 45%, 89%);
+    --Slate-500: hsl(216, 15%, 48%);
+    --Slate-900: hsl(218, 44%, 22%);
+}
+
+/* === general style === */
+html{
+    font-size: 15px;
+    font-family: 'Outfit', sans-serif;
+}
+
+img{
+    max-width: 100%;
+}
+
+/* === body style === */
+body{
+    width: 100%;
+    max-width: 1440px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: var(--Slate-300);
+    gap: 2rem;
+    margin: 0;
+}
+
+.container{
+    grid-area: container;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+    width: min(380px, 90%);
+    height: 100%;
+    padding: 1rem;
+    background: var(--White);
+    border-radius: 1rem;
+}
+
+.qr-code{
+    border-radius: .5rem;
+    margin-bottom: 1rem;
+}
+
+.title{
+    font-size: 1.75rem;
+    color: var(--Slate-900);
+    font-weight: 700;
+    margin-bottom: .75rem;
+}
+
+.text{
+    padding: 0 4rem;
+    font-size: 1rem;
+    color: var(--Slate-500);
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
